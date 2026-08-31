@@ -13,14 +13,16 @@ Not acceptable:
 
 `Clock -> Internet -> VPS -> Panchang API -> Display`
 
-## Milestone 0 Shape
+## Current Repository Shape
 
-Milestone 0 keeps the repository intentionally small:
+After Milestone 1 the repository stays intentionally small:
 
 - `app/` for native Android bootstrap
+- `core-model/` for immutable domain request/result models
 - `docs/` for architecture, calculation, and dependency decisions
 
-No calculation, storage, or networking modules are created yet.
+No calculation, storage, or networking modules beyond `core-model/` are created
+yet.
 
 ## Target Module Direction
 
@@ -48,8 +50,9 @@ Modules should be added only when real code justifies the split.
 
 ## Immediate Next Step
 
-Milestone 1 should define the request/result models and settings types that the
-future engine will use, while keeping them immutable and independent of Android UI.
+Milestone 2 should implement UTC conversion, timezone handling, Julian Day,
+local mean solar time, and Ghati/Pala/Vipala conversion on top of the
+`core-model` request/result types.
 
 ## Product Reference Notes
 

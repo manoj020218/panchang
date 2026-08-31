@@ -33,7 +33,7 @@ fun PanchangApp() {
                     style = MaterialTheme.typography.headlineMedium,
                 )
                 Text(
-                    text = "Milestone 0 bootstrap.\nCalculation engine starts next.",
+                    text = "Milestone 1 core models ready.\nTime engine starts next.",
                     modifier = Modifier.padding(top = 12.dp),
                     style = MaterialTheme.typography.bodyLarge,
                     textAlign = TextAlign.Center,

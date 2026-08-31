@@ -1,24 +1,27 @@
 Current milestone
-Milestone 0 complete
+Milestone 1 complete
 
 Completed
-- Native Android app bootstrap created with Kotlin, Compose, and Gradle Kotlin DSL
-- Required milestone documents added
-- Local Git repository initialized and linked to GitHub remote
-- Kaalaayan marketing PDF requirements extracted into architecture/calculation planning
+- Native Android app bootstrap remains working
+- Added pure `core-model` module for immutable domain types
+- Implemented `GeoLocation`, `CalculationSettings`, `ChronometryInstant`, `PanchangRequest`, and `PanchangResult`
+- Added validation/value-object tests for model defaults and pending milestone coverage
+- Preserved PDF-derived ring/time/calendar requirements in planning docs without treating them as formulas
 
 Tests passing
+- `:core-model:test`
 - `assembleDebug`
 - `testDebugUnitTest`
 
 Known issues
-- Panchang calculation engine not started
+- Panchang calculation engine is still not implemented
 - Convention-dependent rules are still intentionally undefined
 
 Next task
-- Start Milestone 1 with `GeoLocation`, `CalculationSettings`, request model, and `PanchangResult` skeleton, including fields needed for dual time formats, ring positioning, and multi-calendar outputs
+- Start Milestone 2 with UTC conversion, timezone handling, Julian Day, local mean solar time, and Ghati/Pala/Vipala conversion
 
 Important technical decisions
 - Product is Android-native and local-first
 - Runtime calculations must not depend on VPS or internet
-- Repository starts with a single `app` module and splits only when responsibility justifies it
+- `core-model` is a pure domain module and remains independent of Android UI code
+- `PanchangResult` uses explicit pending fields so later milestones do not silently invent unsupported outputs

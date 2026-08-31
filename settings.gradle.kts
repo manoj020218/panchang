@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Panchang"
 include(":app")
+include(":core-model")

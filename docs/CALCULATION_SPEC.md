@@ -2,7 +2,8 @@
 
 ## Current State
 
-No Panchang or astronomical calculations are implemented in Milestone 0.
+Milestone 1 implements the immutable request/result models and calculation
+settings, but no Panchang or astronomical calculations are implemented yet.
 
 This file defines the guardrails for upcoming work so later milestones do not
 silently invent conventions.
@@ -20,13 +21,15 @@ silently invent conventions.
 
 ```kotlin
 PanchangEngine.calculate(
-    instant,
-    location,
-    settings
+    request.instant,
+    request.location,
+    request.settings
 )
 ```
 
-The long-term result should be a single immutable `PanchangResult`.
+The long-term result should be a single immutable `PanchangResult`. Milestone 1
+already defines `ChronometryInstant`, `GeoLocation`, `CalculationSettings`,
+`PanchangRequest`, and the pending-field `PanchangResult` skeleton.
 
 ## Pending Convention Decisions
 
